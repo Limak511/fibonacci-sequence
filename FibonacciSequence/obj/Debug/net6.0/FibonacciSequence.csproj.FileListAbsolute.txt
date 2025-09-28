@@ -1,0 +1,28 @@
+C:\Users\Yung Szopen\source\repos\FibonacciSequence\FibonacciSequence\bin\Debug\net6.0\FibonacciSequence.exe
+C:\Users\Yung Szopen\source\repos\FibonacciSequence\FibonacciSequence\bin\Debug\net6.0\FibonacciSequence.deps.json
+C:\Users\Yung Szopen\source\repos\FibonacciSequence\FibonacciSequence\bin\Debug\net6.0\FibonacciSequence.runtimeconfig.json
+C:\Users\Yung Szopen\source\repos\FibonacciSequence\FibonacciSequence\bin\Debug\net6.0\FibonacciSequence.dll
+C:\Users\Yung Szopen\source\repos\FibonacciSequence\FibonacciSequence\bin\Debug\net6.0\FibonacciSequence.pdb
+C:\Users\Yung Szopen\source\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\FibonacciSequence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Yung Szopen\source\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\FibonacciSequence.AssemblyInfoInputs.cache
+C:\Users\Yung Szopen\source\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\FibonacciSequence.AssemblyInfo.cs
+C:\Users\Yung Szopen\source\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\FibonacciSequence.csproj.CoreCompileInputs.cache
+C:\Users\Yung Szopen\source\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\FibonacciSequence.dll
+C:\Users\Yung Szopen\source\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\refint\FibonacciSequence.dll
+C:\Users\Yung Szopen\source\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\FibonacciSequence.pdb
+C:\Users\Yung Szopen\source\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\FibonacciSequence.genruntimeconfig.cache
+C:\Users\Yung Szopen\source\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\ref\FibonacciSequence.dll
+H:\Format - 16.09.25\repos\FibonacciSequence\FibonacciSequence\bin\Debug\net6.0\FibonacciSequence.exe
+H:\Format - 16.09.25\repos\FibonacciSequence\FibonacciSequence\bin\Debug\net6.0\FibonacciSequence.deps.json
+H:\Format - 16.09.25\repos\FibonacciSequence\FibonacciSequence\bin\Debug\net6.0\FibonacciSequence.runtimeconfig.json
+H:\Format - 16.09.25\repos\FibonacciSequence\FibonacciSequence\bin\Debug\net6.0\FibonacciSequence.dll
+H:\Format - 16.09.25\repos\FibonacciSequence\FibonacciSequence\bin\Debug\net6.0\FibonacciSequence.pdb
+H:\Format - 16.09.25\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\FibonacciSequence.GeneratedMSBuildEditorConfig.editorconfig
+H:\Format - 16.09.25\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\FibonacciSequence.AssemblyInfoInputs.cache
+H:\Format - 16.09.25\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\FibonacciSequence.AssemblyInfo.cs
+H:\Format - 16.09.25\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\FibonacciSequence.csproj.CoreCompileInputs.cache
+H:\Format - 16.09.25\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\FibonacciSequence.dll
+H:\Format - 16.09.25\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\refint\FibonacciSequence.dll
+H:\Format - 16.09.25\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\FibonacciSequence.pdb
+H:\Format - 16.09.25\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\FibonacciSequence.genruntimeconfig.cache
+H:\Format - 16.09.25\repos\FibonacciSequence\FibonacciSequence\obj\Debug\net6.0\ref\FibonacciSequence.dll
